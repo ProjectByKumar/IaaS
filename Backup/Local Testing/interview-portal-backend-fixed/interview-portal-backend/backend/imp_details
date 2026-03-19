@@ -1,0 +1,66 @@
+
+    Admin Details --
+
+C:\UpgradeSolutions\interview-portal-backend\backend\src> Invoke-WebRequest -Uri http://localhost:3000/api/auth/login -Method POST -Headers @{ "Content-Type" = "application/json" } -Body '{"email":"team.upgradesolutions@gmail.com","password":"Test@123"}' | Select-Object -ExpandProperty Content
+{"success":true,"data":{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODJhMGM0Y2ZlMWUyNTViYjcwZGY3N2EiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NDc2NzAyMDksImV4cCI6MTc0NzY3MzgwOX0.op2jMpr06-PftVddwrFVk3QXg45oLFvoH3iM2y9It3A",
+"user":{"id":"682a0c4cfe1e255bb70df77a","email":"team.upgradesolutions@gmail.com","role":"admin","firstName":"FirstAdmin","lastName":"UpdatedUser"}}}
+
+
+Different User (Deleted now)-:
+
+rajurockstart token id = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODJhMTFkM2ZlMWUyNTViYjcwZGY3ODMiLCJyb2xlIjoiY2FuZGlkYXRlIiwiaWF0IjoxNzQ3NTg3NjIxLCJleHAiOjE3NDc1OTEyMjF9.J7ScLD3zgetgoW13i9-H4942bCx0jBxOEN9OFFynNQM"
+
+rajurockstart token id --:
+{"success":true,"data":{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODJhMTFkM2ZlMWUyNTViYjcwZGY3ODMiLCJyb2xlIjoiY2FuZGlkYXRlIiwiaWF0IjoxNzQ3NTg3NjIxLCJleHAiOjE3NDc1OTEyMjF9.J7ScLD3zgetgoW13i9-H4942bCx0jBxOEN9OFFynNQM",
+"user":{"id":"682a11d3fe1e255bb70df783","email":"rajurockstart908070@gmail.com",
+"role":"candidate","firstName":"John","lastName":"Doe"}}}
+
+
+
+{"success":true,"data":{"_id":"682a11d3fe1e255bb70df783","email":"rajurockstart908070@gmail.com","role":"candidate","firstName":"John","lastName":"Doe","profilePicture":"","status":"inactive","profileCompleted":false,"createdAt":"2025-05-18T16:58:59.467Z","updatedAt":"2025-05-18T17:00:21.978Z","__v":0,"lastLogin":"2025-05-18T17:00:21.977Z"}}
+PS C:\UpgradeSolutions\interview-portal-backend\backend\src>
+
+{"success":true,"data":{"_id":"682a11d3fe1e255bb70df783","email":"rajurockstart908070@gmail.com","role":"candidate","firstName":"John","lastName":"Doe","profilePicture":"","status":"inactive","profileCompleted":false,"createdAt":"2025-05-18T16:58:59.467Z","updatedAt":"2025-05-18T17:00:21.978Z","__v":0,"lastLogin":"2025-05-18T17:00:21.977Z"}}
+PS C:\UpgradeSolutions\interview-portal-backend\backend\src>
+
+
+Panelist User creation --:
+
+C:\UpgradeSolutions\interview-portal-backend\backend\src> Invoke-WebRequest -Uri http://localhost:3000/api/auth/register -Method POST -Headers 
+// @{ "Content-Type" = "application/json" } -Body '{"email":"panelist@interviewportal.com","password":"panelist123456",
+// "role":"panelist","firstName":"Panelist","lastName":"One"}' | Select-Object -ExpandProperty Content
+{"success":true,"message":"User registered successfully"}
+PS C:\UpgradeSolutions\interview-portal-backend\backend\src>
+
+Login panelist user --:
+C:\UpgradeSolutions\interview-portal-backend\backend\src> Invoke-WebRequest -Uri http://localhost:3000/api/auth/login -Method POST -Headers 
+// @{ "Content-Type" = "application/json" } -Body '{"email":"panelist@interviewportal.com","password":"panelist123456"}' | Select-Object -ExpandProperty Content
+{"success":true,"data":{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODJiNjA0ZGU2Y2IyMjFhMjExODA3MDEiLCJyb2xlIjoicGFuZWxpc3QiLCJpYXQiOjE3NDc2NzM0OTUsImV4cCI6MTc0NzY3NzA5NX0.U8GXr-c1pzuq0drYoKfh9UuHPYNS6PqdUS_W_uLSTSo",
+"user":{"id":"682b604de6cb221a21180701","email":"panelist@interviewportal.com","role":"panelist","firstName":"Panelist","lastName":"One"}}}
+PS C:\UpgradeSolutions\interview-portal-backend\backend\src>
+
+
+Step 2.4: Create a Candidate Record (POST /api/candidate) - till here its done
+
+Generated App password (Gmail App Key) - cprv xavt tinb umvs
+
+educatioupgrade@gmail.com Token - f391a452a5cf0634ea48ece50227fd4999ba4cc68b25177466326e8d3a7770d4
+
+// Register OAuth Applications:
+// 1. Google 
+// OAuth client created - Google Cloud
+https://console.cloud.google.com/apis/credentials?authuser=2&inv=1&invt=Abzk3Q&project=halogen-eon-462314-n2
+Client ID - 801213199517-cvi0ff7ch0e8calentefllpmp8airnvn.apps.googleusercontent.com
+Client Secret - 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
+
+// 2. GitHub
+Client ID - Ov23liynacuA2rdgQ93G
+Client Secret - 4760407a08a9aca2ef6b4869a1a883622d2da457
+
+linkedin page of upgrade UpgradeSolutions
+https://www.linkedin.com/company/107501201/admin/dashboard/
+Client Id = 86mh94g3wtfoya
+Primary Client Secret = WPL_AP1.4CIWUyrUY4pLBCEH.wAjEow==
+
+public key for pinggy.io 
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDlDVbjGMKt6JP/QMzGgTPs8dp01ggP2FK1xs3xvscWyWBkkR9bTJ/Wg2+veKltpqpNy0CSGYl/xGez3LnjnL+wC1nH9/Tv9WiAdZQvHPiRcDXPDdLcf1nlkCE1r8MJ2tVAeH772c0osAIGfHs6MLxXNmH9Brdrjf2IrEzraXr6YqFGZ3Kn2yPlj+JVRxRzHGJJanM7/a54c4wDxFa/vQLllkyqKqpTfYABiet+YIsRuGzu5jvv0CFAb7N68fglTweON1nE/5JsyaDeqPLiHJbfvS5F+LS36Jl23X3bJ4NgYzcKvpkmqDUiIl43pixBZsU2HAzAh/wnGgtu0nBbXvMeXvWJVxNaKA4YKKt6AZCVQk3oP4OQyCvHVn+cWxkQh5LPa3eWqdNyvNZkm6Sx8ct2gYhjus3W5XW0imWrUqdL99KsOesPPHcbKuS55y79KvRvnzWjQiVhawiwwnf2MLSfZOroi/JQ/IiNXFmtWum6I5A1udRScGZFpn1o6hVDvBBEBoAnzxk9VuLUMWvgT6Nv3VdFZAK/KTr2UgX33ZhhXK87UmH3fb56dcBY5K+KM3L87lZvdudjWSXmN/9Thd4p3sF+M6evaljx0Ng/6sGZndx2SgkhnLxIb84SHKIXUbDS3jWxX0QLBrBr4NwkSNiYI7HSPuMVm7d9GkdM6CQl+Q== your_email@example.com
